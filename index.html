@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#0a7a3e">
+  <meta name="description" content="AARTH GREEN INNOVATIONS – Professional Solar Quotation Maker for Domestic & Commercial projects">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="AARTH Solar">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png" type="image/png">
+  <title>AARTH GREEN – Solar Quotation Maker</title>
+  <style>
+    :root {
+      --green: #0a7a3e;
+      --dark-green: #065c2e;
+      --accent: #f9a825;
+      --light: #e8f5e9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: linear-gradient(160deg, #0a7a3e 0%, #065c2e 50%, #043d1f 100%);
+      min-height: 100vh;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      text-align: center;
+    }
+    .card {
+      background: #fff;
+      color: #222;
+      border-radius: 20px;
+      padding: 36px 28px;
+      max-width: 420px;
+      width: 100%;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+    }
+    .logo {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--green);
+      letter-spacing: -0.5px;
+      margin-bottom: 4px;
+    }
+    .logo span { color: var(--accent); }
+    .tagline {
+      font-size: 0.9rem;
+      color: #666;
+      margin-bottom: 22px;
+    }
+    h1 {
+      font-size: 1.35rem;
+      color: #111;
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+    p.desc {
+      font-size: 0.92rem;
+      color: #555;
+      line-height: 1.5;
+      margin-bottom: 26px;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 15px 20px;
+      border: none;
+      border-radius: 12px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      margin-bottom: 12px;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary {
+      background: var(--green);
+      color: #fff;
+      box-shadow: 0 6px 18px rgba(10,122,62,0.35);
+    }
+    .btn-primary:hover { background: var(--dark-green); }
+    .btn-secondary {
+      background: #f5f5f5;
+      color: #333;
+      border: 1.5px solid #ddd;
+    }
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin: 18px 0 8px;
+    }
+    .feat {
+      background: var(--light);
+      color: var(--dark-green);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 20px;
+    }
+    .footer {
+      margin-top: 28px;
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.75);
+      line-height: 1.5;
+    }
+    .footer a { color: #f9a825; text-decoration: none; }
+    .install-hint {
+      font-size: 0.8rem;
+      color: #777;
+      margin-top: 14px;
+      line-height: 1.4;
+    }
+    @media (max-width: 400px) {
+      .card { padding: 28px 20px; }
+      h1 { font-size: 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">AARTH <span>GREEN</span></div>
+    <div class="tagline">Innovations Pvt Ltd</div>
+
+    <h1>Solar Quotation Maker</h1>
+    <p class="desc">
+      Create professional domestic & commercial solar quotations in minutes. 
+      Live costing, subsidies, 25-year ROI, templates & WhatsApp share.
+    </p>
+
+    <a href="quotation.html" class="btn btn-primary">Open Quotation Maker</a>
+    <a href="quotation.html" download="AARTH_Solar_Quotation_Maker.html" class="btn btn-secondary">Download HTML File</a>
+
+    <div class="features">
+      <span class="feat">Domestic</span>
+      <span class="feat">Commercial + AD</span>
+      <span class="feat">ROI Charts</span>
+      <span class="feat">Templates</span>
+      <span class="feat">Offline</span>
+    </div>
+
+    <p class="install-hint">
+      <strong>On Android / Chrome:</strong><br>
+      Open the tool → Menu (⋮) → “Add to Home screen” or “Install app” for a full-screen app experience.
+    </p>
+  </div>
+
+  <div class="footer">
+    ☎ 7020996841<br>
+    info.aarthgreeninnovations@gmail.com<br>
+    <a href="https://github.com/infoaarthgreeninnovations-ctrl/solar-quotation-maker" target="_blank">GitHub Repository</a>
+  </div>
+
+  <script>
+    // Register service worker for PWA
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js').catch(function(){});
+    }
+  </script>
+</body>
+</html>
